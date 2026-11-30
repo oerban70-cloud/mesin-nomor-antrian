@@ -9,7 +9,7 @@ Nomor terakhir tersimpan di Preferences (flash ESP32), jadi tidak hilang
 walau listrik mati.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/GFUyXBQKRPQ
 
 ## Komponen
 
